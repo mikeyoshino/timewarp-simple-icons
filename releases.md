@@ -1,5 +1,10 @@
 # Releases
 
+## 16.38.1
+
+* Update to simple-icons version 16.38.1
+
+
 ## 16.37.0
 
 * Update to simple-icons version 16.37.0
